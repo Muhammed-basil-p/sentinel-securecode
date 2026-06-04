@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .glass-card {
+    @apply bg-charcoal-light/60 backdrop-blur-glass border border-white/10 rounded-xl shadow-glass;
+  }
+  .btn-primary {
+    @apply bg-electric hover:bg-electric-glow text-white font-medium px-4 py-2 rounded-lg transition-colors;
+  }
+  .btn-ghost {
+    @apply border border-white/20 hover:border-electric/50 text-gray-300 px-4 py-2 rounded-lg transition-colors;
+  }
+}
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+code, .font-mono {
+  font-family: "JetBrains Mono", monospace;
+}
