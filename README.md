@@ -133,7 +133,7 @@ Built as a portfolio-grade MVP demonstrating full-stack architecture, DevSecOps 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/sentinel-securecode.git
+git clone https://github.com/Muhammed-basil-p/sentinel-securecode.git
 cd sentinel-securecode
 ```
 
@@ -340,5 +340,6 @@ This release is an **MVP (≈52/100 production readiness)** suitable for demos, 
 
 Replace with your name and links when publishing:
 
-- GitHub: `@YOUR_USERNAME`
+- GitHub: [@Muhammed-basil-p](https://github.com/Muhammed-basil-p)
+- Repository: [sentinel-securecode](https://github.com/Muhammed-basil-p/sentinel-securecode)
 - LinkedIn: *your profile*
